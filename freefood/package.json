@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "mongodb": "^6.16.0",
+    "mongodb": "^7.10.0",
     "next": "16.4.5",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
